@@ -4,11 +4,17 @@
 
 I'm an MCA student with a bachelor's degree in Commerce (Computer Applications) and hands-on knowledge of full-stack web development. I enjoy building responsive, user-friendly web applications and learning new technologies.
 
-[Explore my portfolio](https://sreerag-p.web.app/)
+[Portfolio](https://sreerag-p.web.app/) | [LinkedIn](https://www.linkedin.com/in/sreerag-p-197114332/)
 
 ## Skills
 
-HTML5, CSS3, JavaScript | React JS, Angular, Node.js | MySQL | Microsoft Office, Google Workspace
+**Web:** HTML5, CSS3, JavaScript
+
+**Frameworks and runtime:** React JS, Angular, Node.js
+
+**Database:** MySQL
+
+**Productivity:** Microsoft Office, Google Workspace
 
 ## Education
 
