@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sreerag P
 
-<!--
-**devsreeragp-coder/devsreeragp-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack web developer | MCA student**
 
-Here are some ideas to get you started:
+I'm an MCA student with a bachelor's degree in Commerce (Computer Applications) and hands-on knowledge of full-stack web development. I enjoy building responsive, user-friendly web applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Explore my portfolio](https://sreerag-p.web.app/)
+
+## Skills
+
+HTML5, CSS3, JavaScript | React JS, Angular, Node.js | MySQL | Microsoft Office, Google Workspace
+
+## Education
+
+**Master of Computer Applications (MCA)** — Chinmaya Institute of Technology, Kannur; Kannur University (2025–present)
+
+**Bachelor of Commerce (Computer Applications)** — Don Bosco College, Sultan Bathery; Calicut University (2022–2025)
+
+## Research
+
+**Customer Awareness about Eco-Friendly Products in Kerala** — International Journal of Innovative Research in Technology (IJIRT). Research on consumer awareness and purchasing behaviour using questionnaires and survey analysis.
